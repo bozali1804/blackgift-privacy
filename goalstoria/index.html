@@ -22,6 +22,7 @@
   th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--border); vertical-align:top; }
   th { color:var(--muted); font-weight:600; }
   a { color:var(--accent); }
+  code { font-size:.9em; }
   hr.split { border:none; border-top:2px dashed var(--border); margin:56px 0; }
   .lang-tag { display:inline-block; background:var(--accent); color:#fff; border-radius:6px;
               padding:2px 10px; font-size:.8rem; font-weight:700; letter-spacing:.5px; margin-top:32px; }
@@ -30,42 +31,54 @@
 </head>
 <body>
 <main>
-<nav class="langs"><a href="#tr">Türkçe</a> · <a href="#en">English</a></nav>
+<nav class="langs"><a href="#tr">Türkçe</a> · <a href="#en">English</a> · <a href="support.html">Destek / Support</a></nav>
 
 <span class="lang-tag" id="tr">TÜRKÇE</span>
 <h1>Futbolika — Gizlilik Politikası</h1>
-<p class="meta">Geliştirici: <strong>BLACKGİFT</strong> · İletişim: <a href="mailto:blackgiftdeveloper@gmail.com">blackgiftdeveloper@gmail.com</a> · Sürüm 1.5 · Yürürlük tarihi: 1 Kasım 2026</p>
+<p class="meta">Geliştirici: <strong>BLACKGİFT</strong> · İletişim: <a href="mailto:blackgiftdeveloper@gmail.com">blackgiftdeveloper@gmail.com</a> · Sürüm 1.6 · Yürürlük tarihi: 27 Kasım 2026</p>
 
-<div class="box"><strong>Kısa özet:</strong> Hesap açmadan oynarsınız; sizin için anonim bir oyuncu kimliği oluşturulur. Verinizi satmayız. Zorla gösterilen reklam yoktur; reklam içeren sürümde ödüllü reklam yalnız siz isteyince açılır ve Google AdMob ile gelir (kapalı betada yalnız test reklamları). E-posta yalnızca hesabınızı isteğe bağlı olarak bağlarsanız işlenir. Hesabınızı ve verilerinizi uygulama içinden ya da <a href="delete-account.html">bu sayfadan</a> silebilirsiniz.</div>
+<div class="box"><strong>Kısa özet:</strong> Hesap açmadan oynarsınız; sizin için anonim bir oyuncu kimliği oluşturulur. Verinizi satmayız. Zorla gösterilen reklam yoktur; reklam içeren sürümde ödüllü reklam yalnız siz isteyince açılır ve Google AdMob ile gelir (kapalı betada yalnız test reklamları). E-posta yalnızca hesabınızı isteğe bağlı olarak bağlarsanız işlenir. Hesabınızı ve verilerinizi uygulama içinden ya da <a href="delete-account.html">bu sayfadan</a> silebilirsiniz. Sorular için <a href="support.html">destek sayfası</a>.</div>
 
 <h2>1. Kim sorumlu?</h2>
-<p>Futbolika mobil oyununu <strong>BLACKGİFT</strong> ("biz") geliştirir ve yayınlar. Kişisel verilerinizle ilgili sorular için: <a href="mailto:blackgiftdeveloper@gmail.com">blackgiftdeveloper@gmail.com</a>.</p>
+
+<p>Futbolika mobil oyununu <strong>BLACKGİFT</strong> ("biz") geliştirir ve yayınlar. Kişisel verilerinizle ilgili sorular için: <strong><a href="mailto:blackgiftdeveloper@gmail.com">blackgiftdeveloper@gmail.com</a></strong>.</p>
 
 <h2>2. Hesap açmadan oynarsınız</h2>
+
 <p>Futbolika'yı kurduğunuzda sizin için <strong>rastgele, anonim bir oyuncu kimliği</strong> oluşturulur. Ad, telefon numarası ya da parola istenmez. Bu kimlik yalnızca skorlarınızı ve ilerlemenizi aynı cihazda sürdürebilmek içindir.</p>
+
 <p>Dilerseniz e-posta adresinizle hesabınızı <strong>bağlayabilirsiniz</strong>; bu, ilerlemenizi başka bir cihazda kurtarmanızı sağlar. Bağlama tamamen isteğe bağlıdır ve oyun bağlamadan da eksiksiz oynanır.</p>
 
 <h2>3. Hangi verileri işliyoruz?</h2>
+
 <div class="table-wrap"><table>
-<tr><th>Veri</th><th>Neden</th><th>Nerede</th></tr>
+<thead><tr><th>Veri</th><th>Neden</th><th>Nerede</th></tr></thead>
+<tbody>
 <tr><td>Anonim oyuncu kimliği</td><td>Skor, ilerleme ve oda kayıtlarını hesabınıza bağlamak</td><td>Sunucu (Supabase)</td></tr>
 <tr><td>Takma ad ve avatar seçimleri (renk, forma, saç vb.)</td><td>Skor tablosunda ve arkadaş odalarında görünmek</td><td>Sunucu; diğer oyunculara görünür</td></tr>
 <tr><td>Seçtiğiniz ülke/bayrak (isteğe bağlı)</td><td>Profilinizde göstermek</td><td>Sunucu; diğer oyunculara görünür</td></tr>
-<tr><td>Oyun sonuçları: skorlar, deneme kayıtları, süreler, sıralama, jeton bakiyesi ve kozmetik sahipliği</td><td>Oyunu çalıştırmak, sıralama üretmek, adil rekabeti korumak</td><td>Sunucu</td></tr>
+<tr><td>Oyun sonuçları: skorlar, deneme kayıtları, süreler, sıralama, günlük görevler ve seri, online maç reytingi ve seri maç skorları, jeton bakiyesi ve kozmetik sahipliği; yarım bırakılan kartın hamleleri</td><td>Oyunu çalıştırmak, sıralama üretmek, adil rekabeti korumak; yarıda bırakılan kartı kaldığı yerden açmak</td><td>Sunucu</td></tr>
 <tr><td>Arkadaş odası ve sosyal veriler: oda kodları, arkadaşlık istekleri, engellemeler</td><td>Arkadaşla oynama ve istenmeyen kişileri engelleme</td><td>Sunucu</td></tr>
+<tr><td>Oyuncu bildirimleri: bildiren ve bildirilen hesap, bildirilen kişinin o anki takma adı, neden (uygunsuz ad, hile, başka bir şey), isteğe bağlı kısa not (en çok 200 karakter), bildirimin yapıldığı ekran; inceleme kararı</td><td>Uygunsuz ad, hile ve kötü davranışı incelemek; gerekirse adı kaldırmak ya da hesabı başkalarından gizlemek</td><td>Sunucu; inceleme kuyruğu. Bildirilen kişiye kimin bildirdiği söylenmez</td></tr>
 <tr><td>E-posta adresi</td><td>Yalnızca hesabınızı bağlarsanız; giriş kodu ve kurtarma için</td><td>Sunucu (kimlik doğrulama)</td></tr>
 <tr><td>İçerik hatası bildirimleri: kategori, ilgili bulmaca/oyuncu, isteğe bağlı kısa not</td><td>Yanlış futbol verisini düzeltmek</td><td>Sunucu; inceleme kuyruğu</td></tr>
 <tr><td>Reddedilen cevap bildirimleri: oyun türü, ilgili deneme ve hücre, futbolcu ve kriterler, uygulama sürümü</td><td>Doğru olduğu kaynakla doğrulanan cevabı herkes için düzeltmek; bildirimin durumunu size göstermek</td><td>Sunucu; inceleme kuyruğu</td></tr>
 <tr><td>Anonim kullanım olayları: açılan ekran, başlayan/biten oyun türü, sonuç özeti (skor, süre), uygulama sürümü, platform, dil</td><td>Hangi modların oynandığını ve hataları anlamak</td><td>Sunucu; 90 gün</td></tr>
 <tr><td>Uygulama hata kayıtları: hatanın türü, uygulama kodundaki yeri (dosya adı, satır, fonksiyon), gruplama izi, açık ekran; uygulama beklenmedik kapandıysa bir sonraki açılışta son ekran ve sürüm</td><td>Uygulamadaki hataları ve çökmeleri bulup düzeltmek</td><td>Sunucu; 90 gün</td></tr>
+<tr><td>İçerik ve güncelleme istekleri: açılışta futbolcu portrelerinin listesi ve gerekince portre görselleri indirilir; uygulama platformunu ve sürüm numarasını gönderip zorunlu güncelleme olup olmadığını sorar. Bu isteklerde IP adresiniz ve standart bağlantı bilgisi sunucuya ulaşır</td><td>İçeriği güncel tutmak, eski sürümü güncellemeye yönlendirmek</td><td>Supabase (içerik depolama); hesabınızla eşleştirilmez, yalnız hizmet sağlayıcının kısa süreli erişim kayıtlarında durur</td></tr>
 <tr><td>Cihaz tercihleri: dil, ses, titreşim, hareket azaltma, 3D avatar, kullanım verisi anahtarı, günlük hatırlatma ve saati</td><td>Uygulamanın sizin ayarlarınızla açılması</td><td><strong>Yalnızca cihazınızda</strong></td></tr>
 <tr><td>Reklam verisi (yalnız reklam içeren sürümde; reklam hazırlanırken ve gösterilirken): IP adresi (yaklaşık konum), reklamla etkileşim (açılma, dokunma, video izleme), performans ve tanılama bilgisi, Android reklam kimliği ve uygulama seti kimliği; ödülün doğrulanması için anonim oyuncu kimliği ve ödülün türü</td><td>Reklam göstermek, ödülü doğrulamak, ölçüm ve sahtekârlığı önleme</td><td>Google (AdMob); bizim sunucumuza yalnız ödülün doğrulandığı bilgisi gelir</td></tr>
 <tr><td>Satın alma kaydı (yalnız jeton paketi aldığınızda): paket, mağaza (Google Play ya da App Store), mağazanın işlem kodu ya da kimliği, zaman, yüklenen jeton</td><td>Ödemenin yapıldığını mağazaya sorup jetonu yüklemek; aynı ödemenin iki kez kullanılmasını önlemek</td><td>Sunucu; hesabınızla. İşlem kimliği hesap silinse de tutulur, sizinle bağı kaldırılır</td></tr>
-</table></div>
-<p>Kullanım olayları ve hata kayıtları <strong>hiçbir zaman</strong> adınızı, e-postanızı, verdiğiniz cevapları ya da serbest metin içermez; hata mesajının metni de gönderilmez. Hem uygulama hem sunucu bu alanları reddeder. Hata kayıtları da kullanım olaylarıyla aynı anahtara bağlıdır: Ayarlar › "Kullanım verisi" anahtarını kapatırsanız hiçbir olay gönderilmez ve bekleyen olaylar cihazdan silinir.</p>
+</tbody></table></div>
+
+<p>Takma ad kaydedilirken sunucuda uygunsuz kelime listesiyle denetlenir; listeye takılan ad kabul edilmez. Liste yalnız sunucuda durur.</p>
+
+<p>Kullanım olayları ve hata kayıtları <strong>hiçbir zaman</strong> adınızı, e-postanızı, verdiğiniz cevapları ya da serbest metin içermez; hata mesajının metni de gönderilmez. Hem uygulama hem sunucu bu alanları reddeder. Hata kayıtları da kullanım olaylarıyla aynı anahtara bağlıdır. Ayarlar › "Kullanım verisi" anahtarını kapatırsanız hiçbir olay gönderilmez ve bekleyen olaylar cihazdan silinir.</p>
+
 <p>Günlük hatırlatma isteğe bağlıdır ve yalnız izin verirseniz açılır. Bildirim telefonunuzda planlanır; sunucuya ya da bir bildirim servisine hiçbir veri gönderilmez. Ayarlar › "Günlük hatırlatma" ile kapatılır.</p>
 
 <h2>4. Neleri toplamıyoruz?</h2>
+
 <ul>
 <li>Konum, rehber, fotoğraf, mikrofon, takvim.</li>
 <li>Reklam kimliğini ve reklam verisini biz toplamayız. Reklam içeren sürümde bu veriyi Google AdMob toplar (bkz. 3. ve 5. bölüm). Zorla gösterilen reklam yoktur: ödüllü reklam yalnız siz isteyince açılır.</li>
@@ -75,80 +88,106 @@
 </ul>
 
 <h2>5. Kimlerle paylaşıyoruz?</h2>
+
 <p>Verileriniz <strong>satılmaz</strong>. Verileri bizim adımıza işleyen tek hizmet sağlayıcı <strong>Supabase</strong>'dir (veritabanı, kimlik doğrulama ve e-posta gönderimi; sunucu bölgesi: <strong>Avrupa Birliği — Frankfurt, Almanya (eu-central-1)</strong>). Verileriniz bu sunucularda saklandığı için <strong>Türkiye dışına aktarılır</strong>. Skor tablosunda ve arkadaş odalarında takma adınız, avatarınız ve skorunuz diğer oyunculara görünür; e-postanız hiçbir oyuncuya gösterilmez.</p>
-<p>Reklam içeren sürümde ödüllü reklamlar <strong>Google AdMob</strong> ile gösterilir. Google, reklam hazırlanırken ve gösterilirken 3. bölümdeki reklam verisini kendi gizlilik politikasına göre bağımsız olarak toplar ve işler (<a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>, <a href="https://policies.google.com/technologies/ads">Google reklam teknolojileri</a>); veriler Türkiye dışında işlenebilir. Kapalı beta sürümünde yalnız Google'ın test reklamları gösterilir; gerçek reklam başlamadan önce Avrupa Birliği ve Birleşik Krallık'taki oyuncular için rıza formu eklenir ve bu politika güncellenir.</p>
+
+<p>Reklam içeren sürümde ödüllü reklamlar <strong>Google AdMob</strong> ile gösterilir. Google, reklam hazırlanırken ve gösterilirken 3. bölümdeki reklam verisini kendi gizlilik politikasına göre bağımsız olarak toplar ve işler (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>, <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a>); veriler Türkiye dışında işlenebilir. Kapalı beta sürümünde yalnız Google'ın test reklamları gösterilir; gerçek reklam başlamadan önce Avrupa Birliği ve Birleşik Krallık'taki oyuncular için rıza formu eklenir ve bu politika güncellenir.</p>
+
 <p>Jeton paketlerinin ödemesi <strong>Google Play</strong> (Android) ya da <strong>Apple App Store</strong> (iOS) üzerinden, mağazanın kendi koşullarıyla yapılır. Satın almadan sonra sunucumuz mağazaya yalnız bu işlemin geçerli olup olmadığını sorar.</p>
+
 <p>Yasal bir zorunluluk olursa yetkili makamlarla yalnız gerekli veriyi paylaşırız.</p>
 
 <h2>6. Ne kadar süre saklıyoruz?</h2>
+
 <ul>
 <li>Hesap verisi (kimlik, takma ad, skorlar, jetonlar, odalar, sosyal graf): hesabınızı silene kadar.</li>
 <li>Anonim kullanım olayları ve uygulama hata kayıtları: <strong>90 gün</strong>; ardından otomatik silinir.</li>
 <li>Reklam verisi: Google'ın kendi saklama kurallarına göre; bizim sunucumuzda yalnız ödülün kaydı hesabınızla birlikte durur.</li>
 <li>Satın alma kaydı: hesabınızı silene kadar; işlem kimliği aynı ödemenin ikinci kez kullanılmaması için hesap silinince de kalır, sizinle bağı kaldırılır.</li>
+<li>Yarım bırakılan kartın hamleleri: kart gönderilince ya da en geç <strong>2 gün</strong> sonra silinir.</li>
+<li>İçerik ve güncelleme isteklerinin erişim kayıtları: hizmet sağlayıcının (Supabase) kısa saklama süresi kadar.</li>
 <li>İçerik hatası bildirimleri: inceleme tamamlanana kadar.</li>
+<li>Oyuncu bildirimleri ve inceleme kayıtları: bildirilen hesap silinene kadar. Bildiren hesabını silerse bildirim kalır, onunla bağı kaldırılır.</li>
 <li>Reddedilen cevap bildirimleri: hesabınızı silene kadar (durumunu Profil'de görebilmeniz için). Bildirimlerden derlenen "bu futbolcu bu kritere uyuyor" iddiası kişisel veri taşımaz ve inceleme kaydı olarak kalır.</li>
 <li>E-posta bağlantısı: hesabı bağlı tuttuğunuz sürece; çıkış yaparak bağlantıyı çözebilirsiniz.</li>
 </ul>
 
 <h2>7. Haklarınız</h2>
+
 <p>6698 sayılı KVKK'nın 11. maddesi ve (uygulanabildiği ölçüde) GDPR kapsamında verilerinize erişme, düzeltme, silme, işlemeye itiraz etme ve şikâyet hakkına sahipsiniz.</p>
+
 <ul>
 <li><strong>Silme (uygulama içinde):</strong> Profil › Hesap › "Hesabı ve verileri sil". Hesabınız ve tüm sunucu verileriniz anında silinir; işlem geri alınamaz. Uygulama yeni bir anonim oyuncu olarak devam eder.</li>
-<li><strong>Silme (web üzerinden):</strong> Uygulamayı kaldırdıysanız ya da uygulamadaki silme seçeneğine erişemiyorsanız <a href="delete-account.html">hesap ve veri silme talebi</a> gönderin.</li>
+<li><strong>Silme (web üzerinden):</strong> uygulamayı kaldırdıysanız ya da uygulamadaki silme seçeneğine erişemiyorsanız <a href="delete-account.html">delete-account.html</a> sayfasından talep gönderin.</li>
 <li><strong>Kullanım verisini kapatma:</strong> Ayarlar › "Kullanım verisi".</li>
 <li><strong>Reklam kimliği:</strong> telefonun Ayarlar › Gizlilik › Reklamlar bölümünden sıfırlanır ya da silinir.</li>
-<li><strong>Diğer talepler:</strong> <a href="mailto:blackgiftdeveloper@gmail.com">blackgiftdeveloper@gmail.com</a> adresine yazın; 30 gün içinde yanıtlarız.</li>
+<li><strong>Diğer talepler:</strong> <strong><a href="mailto:blackgiftdeveloper@gmail.com">blackgiftdeveloper@gmail.com</a></strong> adresine yazın; 30 gün içinde yanıtlarız.</li>
 </ul>
 
 <h2>8. Güvenlik</h2>
+
 <p>Tüm iletişim şifrelidir (TLS). Sunucu verileri satır düzeyinde erişim kurallarıyla korunur; oyun mantığı ve skorlar sunucuda doğrulanır. Uygulamaya gömülü anahtar yalnız genel erişim içindir; yönetim anahtarları uygulamada bulunmaz.</p>
 
 <h2>9. Çocuklar</h2>
+
 <p>Futbolika genel kitleye yöneliktir ve 13 yaşından küçüklere yönelik tasarlanmamıştır. Bilerek çocuklardan veri toplamayız; bir çocuğun hesap bağladığını öğrenirsek hesabı sileriz.</p>
 
 <h2>10. Değişiklikler</h2>
+
 <p>Bu politika değişirse sürüm numarası ve tarih güncellenir; önemli değişikliklerde uygulama içinde bilgilendiririz.</p>
 
 <h2>11. Üçüncü taraf içerik ve krediler</h2>
-<p>Uygulama fotoğraf veya lisanslı arma kullanmaz. 3D karakter gövdesi Kenney (<a href="https://www.kenney.nl">www.kenney.nl</a>) "Animated Characters" paketinden CC0 lisansıyla alınmıştır; ten, saç, yüz ve forma cihazda boyanır. Yazı tipleri Inter ve Barlow Condensed SIL Open Font License 1.1 ile kullanılır. Maç sunumundaki tribün sesleri <a href="https://freesound.org">Freesound</a>'dan CC0 lisanslı kayıtlardır (D.jones, ShangusBurger, mrrap4food, itmightgetloud, Kinoton, blaukreuz). Eksik 11'deki gerçek maç kadroları <a href="https://github.com/statsbomb/open-data">StatsBomb açık verisinden</a> ve Vikipedi maç maddelerinden (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.tr">CC BY-SA 4.0</a>), Kariyer Yolu rotaları Vikipedi oyuncu maddelerinden derlenir. Telefonun paylaşım menüsü godot-share (Kyoz), günlük hatırlatma bildirimi godot-notification-scheduler (Godot Engine Community SDK Integrations) eklentileriyle, ödüllü reklam Poing Studios'un godot-admob eklentisiyle, satın alma godot-google-play-billing (Godot Engine) ve godot_ios_plugin_iap (Hiroki Taira) eklentileriyle açılır; hepsi MIT lisanslıdır. Bu içerikler kişisel veri toplamaz.</p>
+
+<p>Uygulama fotoğraf veya lisanslı arma kullanmaz; futbolcu portreleri Futbolika'nın özgün piksel çizimleridir. 3D karakter gövdesi Kenney (www.kenney.nl) "Animated Characters" paketinden CC0 lisansıyla alınmıştır; ten, saç, yüz ve forma cihazında boyanır. Yazı tipleri Inter ve Barlow Condensed SIL Open Font License 1.1 ile kullanılır. Maç sunumundaki tribün sesleri Freesound'dan CC0 lisanslı kayıtlardır (D.jones, ShangusBurger, mrrap4food, itmightgetloud, Kinoton, blaukreuz). Kayıp Forma'daki gerçek maç kadroları StatsBomb açık verisinden ve Vikipedi maç maddelerinden (CC BY-SA 4.0), Pasaport rotaları ve Ben Kimim? ipuçlarındaki bilgiler Vikipedi oyuncu maddelerinden derlenir (ipuçları kendi cümlelerimizdir). Telefonun paylaşım menüsü godot-share (Kyoz), günlük hatırlatma bildirimi godot-notification-scheduler (Godot Engine Community SDK Integrations) eklentileriyle, ödüllü reklam Poing Studios'un godot-admob eklentisiyle, satın alma godot-google-play-billing (Godot Engine) ve godot_ios_plugin_iap (Hiroki Taira) eklentileriyle açılır; hepsi MIT lisanslıdır. Bu içerikler kişisel veri toplamaz.</p>
 
 <hr class="split">
 
 <span class="lang-tag" id="en">ENGLISH</span>
 <h1>Futbolika — Privacy Policy</h1>
-<p class="meta">Developer: <strong>BLACKGIFT</strong> · Contact: <a href="mailto:blackgiftdeveloper@gmail.com">blackgiftdeveloper@gmail.com</a> · Version 1.5 · Effective date: November 1, 2026</p>
+<p class="meta">Developer: <strong>BLACKGIFT</strong> · Contact: <a href="mailto:blackgiftdeveloper@gmail.com">blackgiftdeveloper@gmail.com</a> · Version 1.6 · Effective date: November 27, 2026</p>
 
-<div class="box"><strong>Short version:</strong> You play without creating an account; an anonymous player id is created for you. We do not sell your data. There are no forced ads; in versions with ads, a rewarded ad only opens when you ask for it and comes from Google AdMob (the closed beta shows test ads only). Email is processed only if you optionally link your account. You can delete your account and data in the app or <a href="delete-account.html#en">from this page</a>.</div>
+<div class="box"><strong>Short version:</strong> You play without creating an account; an anonymous player id is created for you. We do not sell your data. There are no forced ads; in versions with ads, a rewarded ad only opens when you ask for it and comes from Google AdMob (the closed beta shows test ads only). Email is processed only if you optionally link your account. You can delete your account and data in the app or <a href="delete-account.html#en">from this page</a>. For questions, see the <a href="support.html#en">support page</a>.</div>
 
 <h2>1. Who is responsible?</h2>
-<p>The Futbolika mobile game is developed and published by <strong>BLACKGIFT</strong> ("we"). Questions about your personal data: <a href="mailto:blackgiftdeveloper@gmail.com">blackgiftdeveloper@gmail.com</a>.</p>
+
+<p>The Futbolika mobile game is developed and published by <strong>BLACKGIFT</strong> ("we"). Questions about your personal data: <strong><a href="mailto:blackgiftdeveloper@gmail.com">blackgiftdeveloper@gmail.com</a></strong>.</p>
 
 <h2>2. You play without creating an account</h2>
+
 <p>When you install Futbolika a <strong>random, anonymous player id</strong> is created for you. No name, phone number or password is requested. The id only exists so your scores and progress continue on the same device.</p>
+
 <p>You may optionally <strong>link</strong> your account to an email address so you can recover your progress on another device. Linking is entirely optional; the game is fully playable without it.</p>
 
 <h2>3. What data do we process?</h2>
+
 <div class="table-wrap"><table>
-<tr><th>Data</th><th>Why</th><th>Where</th></tr>
+<thead><tr><th>Data</th><th>Why</th><th>Where</th></tr></thead>
+<tbody>
 <tr><td>Anonymous player id</td><td>To attach scores, progress and room records to your account</td><td>Server (Supabase)</td></tr>
 <tr><td>Nickname and avatar choices (colours, kit, hair, …)</td><td>To show you on leaderboards and in friend rooms</td><td>Server; visible to other players</td></tr>
 <tr><td>Chosen country/flag (optional)</td><td>To show on your profile</td><td>Server; visible to other players</td></tr>
-<tr><td>Game results: scores, attempt records, times, rankings, token balance and cosmetic ownership</td><td>To run the game, build leaderboards and keep competition fair</td><td>Server</td></tr>
+<tr><td>Game results: scores, attempt records, times, rankings, daily missions and streak, online match rating and series scores, token balance and cosmetic ownership; the moves of an unfinished card</td><td>To run the game, build leaderboards and keep competition fair; to reopen an unfinished card where you left it</td><td>Server</td></tr>
 <tr><td>Friend room and social data: room codes, friend requests, blocks</td><td>To play with friends and block unwanted players</td><td>Server</td></tr>
+<tr><td>Player reports: the reporting and the reported account, the reported player's nickname at the time, the reason (offensive name, cheating, something else), an optional short note (at most 200 characters), the screen it was sent from; the review decision</td><td>To review offensive names, cheating and abuse; where needed, to remove a name or hide an account from others</td><td>Server; review queue. The reported player is not told who reported them</td></tr>
 <tr><td>Email address</td><td>Only if you link your account; for sign-in codes and recovery</td><td>Server (authentication)</td></tr>
 <tr><td>Content issue reports: category, related puzzle/player, optional short note</td><td>To fix wrong football data</td><td>Server; review queue</td></tr>
 <tr><td>Rejected-answer reports: game type, related attempt and cell, footballer and criteria, app version</td><td>To fix, for everyone, an answer a source confirms; to show you the report's status</td><td>Server; review queue</td></tr>
 <tr><td>Anonymous usage events: opened screen, started/finished game type, result summary (score, time), app version, platform, language</td><td>To understand which modes are played and where errors occur</td><td>Server; 90 days</td></tr>
 <tr><td>App error reports: kind of error, where in the app's code it happened (file name, line, function), a grouping fingerprint, the open screen; after an unexpected close, the last screen and version on the next launch</td><td>To find and fix bugs and crashes</td><td>Server; 90 days</td></tr>
+<tr><td>Content and update requests: on launch the app downloads the list of footballer portraits and, when needed, portrait images; it sends its platform and version number to ask whether an update is required. With these requests your IP address and standard connection details reach the server</td><td>To keep content current and send old versions to an update</td><td>Supabase (content storage); not matched to your account, kept only in the provider's short-lived access logs</td></tr>
 <tr><td>Device preferences: language, sound, haptics, reduced motion, 3D avatar, usage-data switch, daily reminder and its time</td><td>To open the app with your settings</td><td><strong>On your device only</strong></td></tr>
 <tr><td>Ad data (only in versions with ads; while an ad is loaded and shown): IP address (approximate location), ad interactions (opens, taps, video views), performance and diagnostic information, Android advertising ID and app set ID; to verify a reward, the anonymous player id and the reward type</td><td>To show ads, verify rewards, measure them and prevent fraud</td><td>Google (AdMob); our server only learns that a reward was verified</td></tr>
 <tr><td>Purchase record (only when you buy a token pack): pack, store (Google Play or App Store), the store's transaction code or id, time, tokens added</td><td>To ask the store that the payment went through and add the tokens; to stop one payment being used twice</td><td>Server, with your account. The transaction id is kept after account deletion, with the link to you removed</td></tr>
-</table></div>
+</tbody></table></div>
+
 <p>Usage events and error reports <strong>never</strong> contain your name, email, the answers you gave or any free text; the error message itself is not sent either. Both the app and the server reject such fields. Error reports follow the same switch: if you turn off Settings › "Usage data", nothing is sent and pending events are deleted from the device.</p>
+
 <p>The daily reminder is optional and only turns on if you allow notifications. It is scheduled on your phone; no data is sent to our server or to any notification service. Turn it off in Settings › "Daily reminder".</p>
 
+<p>Nicknames are checked on the server against a list of offensive words when they are saved; a name on the list is not accepted. The list stays on the server.</p>
+
 <h2>4. What we do not collect</h2>
+
 <ul>
 <li>Location, contacts, photos, microphone, calendar.</li>
 <li>We don't collect the advertising ID or ad data. In versions with ads, Google AdMob collects them (see sections 3 and 5). There are no forced ads: a rewarded ad only opens when you ask for it.</li>
@@ -158,43 +197,57 @@
 </ul>
 
 <h2>5. Who do we share data with?</h2>
+
 <p>Your data is <strong>not sold</strong>. The only service provider processing data on our behalf is <strong>Supabase</strong> (database, authentication and email delivery; server region: <strong>European Union — Frankfurt, Germany (eu-central-1)</strong>). Because your data is stored on these servers, it is <strong>transferred outside Türkiye</strong>. On leaderboards and in friend rooms your nickname, avatar and score are visible to other players; your email is never shown to any player.</p>
-<p>In versions with ads, rewarded ads are shown through <strong>Google AdMob</strong>. While an ad is loaded and shown, Google independently collects and processes the ad data in section 3 under its own privacy policy (<a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/ads">how Google uses information for ads</a>); it may be processed outside Türkiye. The closed beta shows Google test ads only; before real ads start, a consent form is added for players in the European Union and the United Kingdom and this policy is updated.</p>
+
+<p>In versions with ads, rewarded ads are shown through <strong>Google AdMob</strong>. While an ad is loaded and shown, Google independently collects and processes the ad data in section 3 under its own privacy policy (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>, <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a>); it may be processed outside Türkiye. The closed beta shows Google test ads only; before real ads start, a consent form is added for players in the European Union and the United Kingdom and this policy is updated.</p>
+
 <p>Token packs are paid through <strong>Google Play</strong> (Android) or the <strong>Apple App Store</strong> (iOS) under the store's own terms. After a purchase our server only asks the store whether that transaction is valid.</p>
+
 <p>If legally required, we share only the necessary data with authorities.</p>
 
 <h2>6. How long do we keep it?</h2>
+
 <ul>
 <li>Account data (id, nickname, scores, tokens, rooms, social graph): until you delete your account.</li>
 <li>Anonymous usage events and app error reports: <strong>90 days</strong>, then deleted automatically.</li>
 <li>Ad data: under Google's own retention rules; our server only keeps the reward record with your account.</li>
 <li>Purchase records: until you delete your account; the transaction id stays after deletion, with the link to you removed, so one payment cannot be used twice.</li>
+<li>Moves of an unfinished card: deleted when the card is submitted or after <strong>2 days</strong> at the latest.</li>
+<li>Access logs of content and update requests: for the provider's (Supabase) short retention period.</li>
 <li>Content issue reports: until the review is complete.</li>
+<li>Player reports and review records: until the reported account is deleted. If the reporter deletes their account, the report stays with the link to them removed.</li>
 <li>Rejected-answer reports: until you delete your account (so you can see their status in Profile). The "this footballer meets this criterion" claim compiled from reports carries no personal data and stays as a review record.</li>
 <li>Email link: as long as you keep the account linked; signing out unlinks it.</li>
 </ul>
 
 <h2>7. Your rights</h2>
+
 <p>Under Turkish law no. 6698 (KVKK, article 11) and, where applicable, the GDPR you have the right to access, rectify, erase, object to processing and to lodge a complaint.</p>
+
 <ul>
 <li><strong>Deletion (in the app):</strong> Profile › Account › "Delete account and data". Your account and all server data are deleted immediately; this cannot be undone. The app continues as a new anonymous player.</li>
-<li><strong>Deletion (on the web):</strong> If you uninstalled the app or cannot reach the in-app option, send an <a href="delete-account.html#en">account and data deletion request</a>.</li>
+<li><strong>Deletion (on the web):</strong> if you uninstalled the app or cannot reach the in-app option, send a request from <a href="delete-account.html#en">delete-account.html</a>.</li>
 <li><strong>Turning usage data off:</strong> Settings › "Usage data".</li>
 <li><strong>Advertising ID:</strong> reset or delete it in your phone's Settings › Privacy › Ads.</li>
-<li><strong>Other requests:</strong> write to <a href="mailto:blackgiftdeveloper@gmail.com">blackgiftdeveloper@gmail.com</a>; we answer within 30 days.</li>
+<li><strong>Other requests:</strong> write to <strong><a href="mailto:blackgiftdeveloper@gmail.com">blackgiftdeveloper@gmail.com</a></strong>; we answer within 30 days.</li>
 </ul>
 
 <h2>8. Security</h2>
+
 <p>All traffic is encrypted (TLS). Server data is protected by row-level access rules; game logic and scores are validated on the server. The key embedded in the app grants public access only; administrative keys are never shipped in the app.</p>
 
 <h2>9. Children</h2>
+
 <p>Futbolika is a general-audience game and is not designed for children under 13. We do not knowingly collect data from children; if we learn that a child has linked an account, we delete it.</p>
 
 <h2>10. Changes</h2>
+
 <p>When this policy changes, the version number and date are updated; for material changes we inform you inside the app.</p>
 
 <h2>11. Third-party content and credits</h2>
-<p>The app uses no photographs or licensed crests. The 3D character body comes from Kenney (<a href="https://www.kenney.nl">www.kenney.nl</a>) "Animated Characters" under CC0; skin, hair, face and kit are painted on the device. The typefaces Inter and Barlow Condensed are used under the SIL Open Font License 1.1. Crowd sounds in the match presentation are CC0 recordings from <a href="https://freesound.org">Freesound</a> (D.jones, ShangusBurger, mrrap4food, itmightgetloud, Kinoton, blaukreuz). Real line-ups in Missing 11 come from <a href="https://github.com/statsbomb/open-data">StatsBomb open data</a> and Wikipedia match articles (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>); Career Path routes come from Wikipedia player articles. The phone's share sheet uses godot-share (Kyoz) and the daily reminder uses godot-notification-scheduler (Godot Engine Community SDK Integrations), and rewarded ads use Poing Studios' godot-admob, and purchases use godot-google-play-billing (Godot Engine) and godot_ios_plugin_iap (Hiroki Taira), all under the MIT licence. None of this content collects personal data.</p>
+
+<p>The app uses no photographs or licensed crests; footballer portraits are Futbolika's original pixel drawings. The 3D character body comes from Kenney (www.kenney.nl) "Animated Characters" under CC0; skin, hair, face and kit are painted on the device. The typefaces Inter and Barlow Condensed are used under the SIL Open Font License 1.1. Crowd sounds in the match presentation are CC0 recordings from Freesound (D.jones, ShangusBurger, mrrap4food, itmightgetloud, Kinoton, blaukreuz). Real line-ups in Missing Shirt come from StatsBomb open data and Wikipedia match articles (CC BY-SA 4.0); Passport routes and the facts in Who Am I? clues come from Wikipedia player articles (the clues are our own sentences). The phone's share sheet uses godot-share (Kyoz) and the daily reminder uses godot-notification-scheduler (Godot Engine Community SDK Integrations) and rewarded ads use Poing Studios' godot-admob, and purchases use godot-google-play-billing (Godot Engine) and godot_ios_plugin_iap (Hiroki Taira), all under the MIT licence. None of this content collects personal data.</p>
 </main>
 </body>
 </html>
