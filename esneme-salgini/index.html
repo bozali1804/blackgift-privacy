@@ -48,7 +48,8 @@
 <tr><td>Oyun ilerlemesi: geçilen duraklar, yıldızlar, albüm, damgalar, ipucu sayısı</td><td>Kaldığınız yerden sürdürebilmeniz</td><td>Yalnızca cihazınızda</td></tr>
 <tr><td>Tercihler: dil, müzik, ses, titreşim</td><td>Oyunun sizin ayarlarınızla açılması</td><td>Yalnızca cihazınızda</td></tr>
 <tr><td>Reklam verisi: IP adresi (yaklaşık konumu tahmin etmeye yarar), reklam kimliği ve benzeri cihaz kimlikleri, uygulamayı açma ve reklama dokunma gibi etkileşimler, tanılama ve performans bilgisi</td><td>Reklam göstermek, ölçmek ve sahteciliği önlemek</td><td>Google (AdMob)</td></tr>
-<tr><td>Oyun olayları: hangi durağın oynandığı, kaç esnemeyle geçildiği, ipucu kullanımı, izlenen ödüllü reklamın türü, oturum bilgisi; kuruluma verilen rastgele kimlik, reklam kimliği, IP adresinden çıkarılan yaklaşık konum, cihaz modeli ve sürüm bilgisi</td><td>Durakların zorluğunu ayarlamak, oyuncuların nerede takıldığını görmek</td><td>Google (Analytics for Firebase)</td></tr>
+<tr><td>Oyun olayları: hangi durağın oynandığı, kaç esnemeyle geçildiği, ipucu kullanımı, izlenen ödüllü reklamın türü, "Reklamsız" teklifinin açılması ve satın alınması (ürün, tutar, para birimi), oturum bilgisi; kuruluma verilen rastgele kimlik, reklam kimliği, IP adresinden çıkarılan yaklaşık konum, cihaz modeli ve sürüm bilgisi</td><td>Durakların zorluğunu ayarlamak, oyuncuların nerede takıldığını görmek</td><td>Google (Analytics for Firebase)</td></tr>
+<tr><td>Satın alma (yalnız "Reklamsız" alırsanız): paketin sizde olup olmadığı</td><td>Reklamları kaldırmak, telefon değiştirdiğinizde paketi geri açmak</td><td>Google Play; sonucu cihazınızda tutulur</td></tr>
 <tr><td>Çökme ve hata kayıtları: hatanın koddaki yeri, cihaz modeli, işletim sistemi ve uygulama sürümü, bellek ve depolama durumu, kurulum kimliği</td><td>Hataları bulup düzeltmek</td><td>Google (Firebase Crashlytics)</td></tr>
 </table></div>
 <p>Oyun olayları ve hata kayıtları adınızı, e-postanızı ya da yazdığınız bir metni içermez; oyunda metin yazılan bir yer yoktur.</p>
@@ -57,11 +58,11 @@
 <ul>
 <li>Hesap, ad, e-posta, telefon numarası, parola.</li>
 <li>Hassas konum, rehber, fotoğraf, mikrofon, kamera, takvim.</li>
-<li>Ödeme bilgisi: oyunda uygulama içi satın alma yoktur.</li>
+<li>Ödeme bilgisi: "Reklamsız" paketinin ödemesini Google Play alır; kart ve hesap bilginiz bize ulaşmaz.</li>
 </ul>
 
 <h2>4. Reklamlar</h2>
-<p><strong>Ödüllü reklam</strong> yalnızca siz isteyince açılır (ipucu ya da ek esneme için). Durakların arasında, belirli aralıklarla <strong>geçiş reklamı</strong> da gösterilebilir. Google, reklam verisini kendi politikasına göre işler: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> · <a href="https://policies.google.com/technologies/partner-sites">Google bu bilgileri nasıl kullanır</a>.</p>
+<p><strong>Ödüllü reklam</strong> yalnızca siz isteyince açılır (ipucu ya da ek esneme için). Durakların arasında, belirli aralıklarla <strong>geçiş reklamı</strong> da gösterilebilir; "Reklamsız" paketini alanlara geçiş reklamı gösterilmez. Google, reklam verisini kendi politikasına göre işler: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> · <a href="https://policies.google.com/technologies/partner-sites">Google bu bilgileri nasıl kullanır</a>.</p>
 
 <h2>5. İzniniz ve seçimleriniz</h2>
 <ul>
@@ -79,6 +80,7 @@
 <li>Oyun ilerlemesi ve tercihler: oyunu kaldırana kadar cihazınızda.</li>
 <li>Oyun olayları: Google Analytics'te en çok 14 ay. Hata kayıtları: Crashlytics'te 90 gün.</li>
 <li>Reklam verisi: Google'ın kendi saklama kurallarına göre.</li>
+<li>Satın alma kaydı: Google Play hesabınızda, Google'ın kurallarına göre. Oyunu silmek satın almayı silmez.</li>
 </ul>
 
 <h2 id="veri-silme">8. Verilerin silinmesi</h2>
@@ -112,7 +114,8 @@
 <tr><td>Game progress: cleared stops, stars, album, stamps, number of hints</td><td>So you can continue where you left off</td><td>Only on your device</td></tr>
 <tr><td>Preferences: language, music, sound, vibration</td><td>So the game opens with your settings</td><td>Only on your device</td></tr>
 <tr><td>Ad data: IP address (which may be used to estimate general location), advertising ID and similar device identifiers, interactions such as app launches and ad taps, diagnostics and performance information</td><td>To show and measure ads and to prevent fraud</td><td>Google (AdMob)</td></tr>
-<tr><td>Game events: which stop was played, how many yawns it took, hint use, which kind of rewarded ad was watched, session information; a random ID given to the installation, advertising ID, approximate location derived from the IP address, device model and version information</td><td>To tune the difficulty and see where players get stuck</td><td>Google (Analytics for Firebase)</td></tr>
+<tr><td>Game events: which stop was played, how many yawns it took, hint use, which kind of rewarded ad was watched, opening the "Remove ads" offer and buying it (product, amount, currency), session information; a random ID given to the installation, advertising ID, approximate location derived from the IP address, device model and version information</td><td>To tune the difficulty and see where players get stuck</td><td>Google (Analytics for Firebase)</td></tr>
+<tr><td>Purchase (only if you buy "Remove ads"): whether you own it</td><td>To remove ads and to restore the purchase on a new phone</td><td>Google Play; the result is kept on your device</td></tr>
 <tr><td>Crash and error reports: where in the code the error happened, device model, operating system and app version, memory and storage state, installation ID</td><td>To find and fix errors</td><td>Google (Firebase Crashlytics)</td></tr>
 </table></div>
 <p>Game events and error reports never contain your name, your email or any text you type; there is nowhere in the game to type text.</p>
@@ -121,11 +124,11 @@
 <ul>
 <li>An account, name, email, phone number or password.</li>
 <li>Precise location, contacts, photos, microphone, camera or calendar.</li>
-<li>Payment details: the game has no in-app purchases.</li>
+<li>Payment details: Google Play handles the payment for "Remove ads"; your card and account details never reach us.</li>
 </ul>
 
 <h2>4. Ads</h2>
-<p><strong>Rewarded ads</strong> open only when you ask for them (for a hint or extra yawns). <strong>Interstitial ads</strong> may also be shown between stops from time to time. Google processes ad data under its own policy: <a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/partner-sites">How Google uses this information</a>.</p>
+<p><strong>Rewarded ads</strong> open only when you ask for them (for a hint or extra yawns). <strong>Interstitial ads</strong> may also be shown between stops from time to time; they are not shown to players who bought "Remove ads". Google processes ad data under its own policy: <a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/partner-sites">How Google uses this information</a>.</p>
 
 <h2>5. Your consent and choices</h2>
 <ul>
@@ -143,6 +146,7 @@
 <li>Game progress and preferences: on your device until you uninstall the game.</li>
 <li>Game events: at most 14 months in Google Analytics. Error reports: 90 days in Crashlytics.</li>
 <li>Ad data: according to Google's own retention rules.</li>
+<li>Purchase record: in your Google Play account, under Google's rules. Uninstalling the game does not delete the purchase.</li>
 </ul>
 
 <h2 id="data-deletion">8. Deleting your data</h2>
